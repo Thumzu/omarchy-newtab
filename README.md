@@ -50,6 +50,7 @@ This removes the template, the hook and `extension/theme.css`, and leaves the re
 ## Known limitations
 
 - **"Failed to load resource: theme.css" on `chrome://extensions`.** You get this if the extension is loaded before `install.sh` has run, or after `uninstall.sh`. The page uses its dark fallback colors in the meantime. Running `./install.sh` fixes it; then click **Clear all** on the extension's errors page.
+- **Font changes need a Chrome restart.** Chrome reads the system font list only when it starts, so after `omarchy font set`, quit Chrome completely (`pkill chrome`) and reopen it.
 
 ## Development
 

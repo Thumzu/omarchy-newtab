@@ -49,16 +49,16 @@
 
 ## 6. Continuous integration
 
-- [ ] 6.1 Add `.github/workflows/test.yml`, which on every push and pull request installs dependencies and Playwright Chromium and then runs the hook, template and browser tests; verify the workflow passes on GitHub after the first push
+- [x] 6.1 Add `.github/workflows/test.yml`, which on every push and pull request installs dependencies and Playwright Chromium and then runs the hook, template and browser tests; verify the workflow passes on GitHub after the first push
 - [ ] 6.2 Add the workflow's status badge and the Playwright screenshots to the README; verify the badge shows "passing" on the GitHub page
 
 ## 7. End-to-end checks on Omarchy
 
-- [ ] 7.1 With the extension loaded in Chrome, switch between at least three themes (including a light one), opening a new tab after each; verify each tab matches the theme and that already-open tabs update only after reloading
-- [ ] 7.2 Open new tabs repeatedly and watch for a white or unthemed frame; verify there is none from the page itself (record any frame drawn by Chrome itself as a known limitation in the README)
-- [ ] 7.3 Open a new tab and type at once; verify the text goes into the address bar
-- [ ] 7.4 Change the font with `omarchy font set` and open a new tab; verify the page uses the new font
-- [ ] 7.5 Check `chrome://extensions` for the extension; verify it lists no permissions and shows no errors once `theme.css` has been delivered
+- [x] 7.1 With the extension loaded in Chrome, switch between at least three themes (including a light one), opening a new tab after each; verify each tab matches the theme and that already-open tabs update only after reloading
+- [x] 7.2 Open new tabs repeatedly and watch for a white or unthemed frame; verify there is none from the page itself (record any frame drawn by Chrome itself as a known limitation in the README)
+- [x] 7.3 Open a new tab and type at once; verify the text goes into the address bar
+- [x] 7.4 Change the font with `omarchy font set` and open a new tab; verify the page uses the new font
+- [x] 7.5 Check `chrome://extensions` for the extension; verify it lists no permissions and shows no errors once `theme.css` has been delivered
 
 ## Workflow follow-up
 

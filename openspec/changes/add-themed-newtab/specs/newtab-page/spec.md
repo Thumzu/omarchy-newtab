@@ -69,10 +69,10 @@ The page's first rendered frame SHALL already use the theme's colors, or the fal
 - **THEN** the background and text colors are still the theme's (or the fallback) colors
 
 ### Requirement: Uses the system monospace font
-The page SHALL draw its text in the system's monospace font, so the font Omarchy sets for the desktop also applies to the page without further configuration.
+The page SHALL draw its text in the system's monospace font, so the font Omarchy sets for the desktop also applies to the page without further configuration. Browsers read the system font list at startup, so a font change shows after the browser restarts.
 
 #### Scenario: Font follows the desktop
-- **WHEN** the desktop's monospace font is changed with Omarchy and a new tab is opened
+- **WHEN** the desktop's monospace font is changed with Omarchy, the browser is restarted, and a new tab is opened
 - **THEN** the page's text is drawn in the new monospace font
 
 ### Requirement: Requests no permissions
