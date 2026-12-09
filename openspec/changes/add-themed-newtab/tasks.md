@@ -50,7 +50,7 @@
 ## 6. Continuous integration
 
 - [x] 6.1 Add `.github/workflows/test.yml`, which on every push and pull request installs dependencies and Playwright Chromium and then runs the hook, template and browser tests; verify the workflow passes on GitHub after the first push
-- [ ] 6.2 Add the workflow's status badge and the Playwright screenshots to the README; verify the badge shows "passing" on the GitHub page
+- [x] 6.2 Add the workflow's status badge and the Playwright screenshots to the README; verify the badge shows "passing" on the GitHub page
 
 ## 7. End-to-end checks on Omarchy
 
