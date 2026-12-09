@@ -1,0 +1,9 @@
+# Test fixture: a dark palette in Omarchy's colors.toml format.
+mode = "dark"
+
+accent = "#8aadf4"
+muted = "#6e738d"
+background = "#24273a"
+foreground = "#cad3f5"
+selection = "#363a4f"
+red = "#ed8796"

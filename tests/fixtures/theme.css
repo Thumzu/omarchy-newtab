@@ -1,0 +1,8 @@
+/* Test fixture: the template rendered with tests/fixtures/colors-dark.toml. */
+:root {
+  --nt-bg: #24273a;
+  --nt-fg: #cad3f5;
+  --nt-muted: #6e738d;
+  --nt-accent: #8aadf4;
+  color-scheme: dark;
+}
